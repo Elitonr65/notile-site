@@ -1,0 +1,44 @@
+# Sistema operacional
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Segredos e configuracoes locais
+.env
+.env.*
+!.env.example
+
+# Chaves e certificados
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# Instaladores e pacotes de distribuicao
+*.apk
+*.aab
+downloads/
+releases/
+
+# Dependencias, compilacao e cache
+node_modules/
+dist/
+build/
+.wrangler/
+
+# Arquivos temporarios e logs
+*.tmp
+*.bak
+*.log
+
+# Backups com extensao ou sufixo de backup
+*.backup
+*.backup-*
