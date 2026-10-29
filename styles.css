@@ -1365,3 +1365,80 @@ h2 {
     animation: none !important;
   }
 }
+/* NOTILE USER-FACING POLISH 2026-10: refinamento de interface para usuarios finais */
+.app-icon.date-icon {
+  padding: 0;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+}
+.app-icon.date-icon .app-icon-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+.status-available {
+  color: #13765a;
+  background: #e8faf1;
+  border-color: #b9e9d2;
+}
+.download-panel,
+.download-copy,
+.download-state {
+  min-width: 0;
+  box-sizing: border-box;
+}
+.download-panel {
+  grid-template-columns: minmax(80px, 110px) minmax(0, 1fr) minmax(0, 230px);
+}
+.download-state {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+.download-state > * {
+  max-width: 100%;
+  box-sizing: border-box;
+}
+.download-state strong,
+.download-state small {
+  display: block;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.download-state .button {
+  display: flex;
+  width: 100%;
+  max-width: 100%;
+  justify-content: center;
+  text-align: center;
+  white-space: normal;
+  box-sizing: border-box;
+}
+.download-state .button + .button {
+  margin-top: .55rem;
+}
+@media (max-width: 900px) {
+  .download-panel {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 2fr);
+  }
+  .download-decoration { grid-column: 1; grid-row: 1; }
+  .download-copy { grid-column: 2; grid-row: 1; }
+  .download-state {
+    grid-column: 1 / -1;
+    justify-self: stretch;
+    max-width: none;
+  }
+}
+@media (max-width: 620px) {
+  .download-panel { grid-template-columns: minmax(0, 1fr); }
+  .download-decoration,
+  .download-copy,
+  .download-state { grid-column: 1; grid-row: auto; }
+  .download-decoration { justify-self: start; }
+  .download-state { padding: clamp(1rem, 4vw, 1.4rem); }
+}
