@@ -18,7 +18,16 @@ const aplicativos = [
     descricao:
       'Controle de validade de produtos, lembretes locais e histórico de movimentações.',
     plataforma: 'Android',
-    status: 'Em validação',
+    status: 'Disponível',
+    downloadUrl: 'https://github.com/Elitonr65/notile-downloads/releases/latest/download/NotileDate-0.1.0-release.apk',
+  },
+  {
+    id: 'notile-cash',
+    nome: 'NOTILE CASH',
+    descricao:
+      'Controle de pedidos, ganhos, metas e relatórios financeiros.',
+    plataforma: 'Android',
+    status: 'Em homologação',
     downloadUrl: null,
   },
   {
