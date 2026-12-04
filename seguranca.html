@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07152b">
+  <meta name="description" content="Orientações oficiais de segurança, verificação SHA-256 e instalação dos aplicativos Notile.">
+  <title>Segurança e instalação — Notile</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-symbol" aria-hidden="true">
+          <svg viewBox="0 0 64 64">
+            <path d="M52 7C29 8 13 17 11 35c-1 9 5 16 13 16C43 51 52 32 52 7Z" fill="#65da5b"/>
+            <path d="M14 53C23 39 34 27 48 13" fill="none" stroke="#f7fff8" stroke-width="2.4"/>
+          </svg>
+        </span>
+        <span class="brand-copy"><strong>NOTILE</strong><small>SUSTAIN SOLUTION TECHNOLOGY</small></span>
+      </a>
+      <a class="button button-quiet" href="index.html">Voltar ao portal</a>
+    </div>
+  </header>
+
+  <main id="conteudo" class="privacy-main">
+    <div class="container">
+      <article class="privacy-card">
+        <p class="eyebrow">DOWNLOAD SEGURO</p>
+        <h1>Segurança e instalação<span class="heading-period">.</span></h1>
+        <p class="legal-meta">Última atualização: 4 de dezembro de 2026</p>
+
+        <h2>1. Utilize somente os canais oficiais</h2>
+        <p>
+          Baixe os aplicativos pela seção
+          <a href="index.html#downloads">Downloads</a>
+          deste portal ou pelos releases do repositório oficial:
+          <a href="https://github.com/Elitonr65/notile-downloads"
+            target="_blank" rel="noopener noreferrer">Notile Downloads</a>.
+        </p>
+        <p>
+          Não instale arquivos recebidos por mensagens, links desconhecidos
+          ou repositórios que imitem a identidade da Notile.
+        </p>
+
+        <h2>2. Confira a versão antes de instalar</h2>
+        <ul>
+          <li>Notile Date: versão 0.1.0 para Android.</li>
+          <li>NOTILE CASH: versão 1.0.2 para Android 7.0 ou superior.</li>
+        </ul>
+        <p>
+          Confirme se o nome do APK e a versão correspondem ao release
+          selecionado. Consulte o arquivo SHA256SUMS.txt publicado
+          junto ao pacote.
+        </p>
+
+        <h2>3. Verificação SHA-256 no Windows</h2>
+        <p>
+          Depois de baixar o APK, abra o PowerShell e execute o comando
+          correspondente ao nome do arquivo:
+        </p>
+        <pre><code>Get-FileHash "$env:USERPROFILE\Downloads\NotileDate-0.1.0-release.apk" -Algorithm SHA256</code></pre>
+        <p>Para o NOTILE CASH:</p>
+        <pre><code>Get-FileHash "$env:USERPROFILE\Downloads\NotileCash-1.0.2.apk" -Algorithm SHA256</code></pre>
+        <p>
+          Compare o resultado com o hash publicado no arquivo
+          SHA256SUMS.txt do release correspondente. Se os valores
+          não forem iguais, não instale o arquivo. Exclua-o e realize
+          um novo download pelo canal oficial.
+        </p>
+
+        <h2>4. Instalação no Android</h2>
+        <ol>
+          <li>Baixe o APK diretamente do release oficial.</li>
+          <li>Abra o arquivo pelo gerenciador de arquivos do Android.</li>
+          <li>Se necessário, autorize temporariamente a instalação para o aplicativo utilizado no download.</li>
+          <li>Leia as informações do Android e confirme a instalação somente quando a origem e a versão forem reconhecidas.</li>
+          <li>Após a instalação, revogue a autorização de instalação de aplicativos desconhecidos, caso não seja mais necessária.</li>
+        </ol>
+        <p>
+          Os nomes e caminhos das configurações podem variar conforme
+          o fabricante e a versão do Android. Não desative mecanismos
+          de proteção do aparelho para forçar uma instalação.
+        </p>
+
+        <h2>5. Atualização sem perda de dados</h2>
+        <p>
+          Antes de atualizar, trocar de aparelho ou reinstalar um aplicativo,
+          faça uma cópia dos registros importantes.
+        </p>
+        <p>
+          No NOTILE CASH, utilize o recurso de backup criptografado
+          e mantenha a senha em local seguro. A senha não pode ser
+          recuperada pela Notile.
+        </p>
+        <p>
+          Não desinstale o aplicativo nem limpe seus dados para tentar
+          corrigir um problema antes de verificar se existe um backup
+          válido. Uma atualização assinada de forma incompatível pode
+          ser recusada pelo Android; nesse caso, procure o suporte antes
+          de remover a instalação existente.
+        </p>
+
+        <h2>6. Alertas do Android ou Play Protect</h2>
+        <p>
+          O Android pode apresentar avisos sobre instalação de APK
+          fora da loja oficial. Verifique a origem e o hash do arquivo,
+          não ignore alertas de segurança e não prossiga quando houver
+          dúvidas sobre a autenticidade do pacote.
+        </p>
+        <p>
+          A verificação SHA-256 confirma que o arquivo corresponde
+          ao hash publicado, mas não substitui análise de segurança
+          independente nem constitui certificação de ausência de riscos.
+        </p>
+
+        <h2>7. Como comunicar um problema</h2>
+        <p>
+          Informe o nome do aplicativo, versão, modelo do dispositivo,
+          versão do Android e descrição do comportamento observado.
+          Não envie PIN, senha de backup, códigos de autenticação
+          ou arquivos pessoais sem necessidade.
+        </p>
+        <p>
+          Contato:
+          <a href="mailto:elitonr65@gmail.com?subject=Seguranca%20e%20suporte%20Notile">
+            elitonr65@gmail.com
+          </a>.
+        </p>
+
+        <a class="privacy-back" href="index.html">← Voltar ao portal Notile</a>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear">2026</span> Notile.</span>
+      <a href="suporte.html">Suporte</a>
+    </div>
+  </footer>
+</body>
+</html>

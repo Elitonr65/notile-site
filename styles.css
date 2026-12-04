@@ -1459,3 +1459,257 @@ h2 {
   object-fit: contain;
   border-radius: inherit;
 }
+
+/* ==========================================================
+   NOTILE PORTAL — FINALIZAÇÃO 2026-12
+   Catálogo, downloads, políticas e acessibilidade.
+   ========================================================== */
+
+.app-card-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.app-card-foot {
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.text-link,
+.release-links a,
+.faq-more a {
+  color: #42c9d7;
+  font-size: 11px;
+  font-weight: 750;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.text-link:hover,
+.release-links a:hover,
+.faq-more a:hover {
+  color: #a7f3e5;
+}
+
+.release-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.release-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 25px;
+  border: 1px solid rgba(132, 194, 212, 0.2);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.035);
+  box-shadow: 0 15px 38px rgba(0, 0, 0, 0.12);
+}
+
+.release-card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.release-card-head img {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  border-radius: 12px;
+  object-fit: contain;
+}
+
+.release-card-head strong,
+.release-card-head small {
+  display: block;
+}
+
+.release-card-head strong {
+  font-size: 15px;
+}
+
+.release-card-head small {
+  margin-top: 3px;
+  color: #9fb5cd;
+  font-size: 11px;
+}
+
+.release-card p {
+  color: #afc1d4;
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.release-card .button {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+}
+
+.release-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 18px;
+}
+
+.release-links a {
+  font-size: 10px;
+}
+
+.download-disclaimer {
+  max-width: 850px;
+  margin: 25px auto 0;
+  color: #8fa7c0;
+  font-size: 11px;
+  line-height: 1.8;
+}
+
+.faq-section {
+  background: #0a1d38;
+}
+
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.faq-item {
+  padding: 21px;
+  border: 1px solid rgba(139, 189, 216, 0.17);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.025);
+}
+
+.faq-item h3 {
+  margin: 0 0 9px;
+  color: #f5f9ff;
+  font-size: 13px;
+}
+
+.faq-item p {
+  margin: 0;
+  color: #a9bdd2;
+  font-size: 11px;
+  line-height: 1.85;
+}
+
+.faq-more {
+  margin-top: 25px;
+  color: #a9bdd2;
+  font-size: 11px;
+  line-height: 1.9;
+}
+
+.faq-more a {
+  margin-inline: 2px;
+}
+
+.footer-links {
+  flex-wrap: wrap;
+  row-gap: 12px;
+}
+
+.footer-links a {
+  font-size: 10px;
+}
+
+.legal-meta {
+  margin: 8px 0 25px;
+  color: #7f9bb8 !important;
+  font-size: 11px !important;
+}
+
+.privacy-card h3 {
+  margin-top: 21px;
+  margin-bottom: 8px;
+  color: #e4f4ff;
+  font-size: 17px;
+}
+
+.privacy-card ul,
+.privacy-card ol {
+  padding-left: 23px;
+  color: #b3c5d8;
+}
+
+.privacy-card li {
+  margin-bottom: 8px;
+}
+
+.privacy-card pre {
+  overflow-x: auto;
+  max-width: 100%;
+  padding: 14px 16px;
+  border: 1px solid rgba(99, 184, 215, 0.22);
+  border-radius: 9px;
+  background: #041020;
+  color: #b4f0df;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.privacy-card code {
+  overflow-wrap: anywhere;
+}
+
+.privacy-card strong {
+  color: #eff9ff;
+}
+
+.privacy-card a {
+  overflow-wrap: anywhere;
+}
+
+.privacy-card .button {
+  display: inline-flex;
+  margin-top: 15px;
+}
+
+@media (max-width: 720px) {
+  .release-grid,
+  .faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .release-card {
+    padding: 20px;
+  }
+
+  .release-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .app-card-foot {
+    align-items: stretch;
+  }
+
+  .app-card-foot .button {
+    justify-content: center;
+    text-align: center;
+  }
+
+  .legal-meta {
+    font-size: 10px !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation: none !important;
+    transition: none !important;
+  }
+}
